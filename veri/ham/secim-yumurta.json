@@ -1,0 +1,81 @@
+{
+  "cekilmeZamani": "2026-12-13T02:13:39.000Z",
+  "aranan": "Yumurta",
+  "beklenenKategoriler": [
+    "yumurta"
+  ],
+  "filtrelenmisUrunSayisi": 24,
+  "satirSayisi": 27,
+  "marketEnIyi": [
+    {
+      "market": "a101",
+      "sube": "Varyap Ataşehir Istanbul",
+      "urun": "Güres Bıldırcın Yumurta 12 Adet",
+      "fiyat": 55,
+      "birimFiyat": 4.5833335,
+      "birim": "Adet",
+      "indexTime": "12.12.2026 11:18",
+      "indirimli": ""
+    },
+    {
+      "market": "sok",
+      "sube": "Ümraniye 3001cad",
+      "urun": "Güres Bıldırcın Yumurta 12 Adet",
+      "fiyat": 61.9,
+      "birimFiyat": 5.1583333,
+      "birim": "Adet",
+      "indexTime": "12.12.2026 11:18",
+      "indirimli": ""
+    },
+    {
+      "market": "carrefour",
+      "sube": "Istanbul Soyak Yenışehır 2 Mın",
+      "urun": "Carrefour Yumurta 30 Adet",
+      "fiyat": 179.5,
+      "birimFiyat": 5.983333,
+      "birim": "Adet",
+      "indexTime": "12.12.2026 11:18",
+      "indirimli": ""
+    },
+    {
+      "market": "bim",
+      "sube": "Geçit  Ataşehir",
+      "urun": "Gordo Organik Small Yumurta 30 Adet",
+      "fiyat": 185,
+      "birimFiyat": 6.1666665,
+      "birim": "Adet",
+      "indexTime": "12.12.2026 11:13",
+      "indirimli": ""
+    },
+    {
+      "market": "migros",
+      "sube": "Finans Merkezi Istanbul Mm",
+      "urun": "Güres Bıldırcın Yumurta 12 Adet",
+      "fiyat": 81.95,
+      "birimFiyat": 6.8291664,
+      "birim": "Adet",
+      "indexTime": "12.12.2026 11:18",
+      "indirimli": ""
+    },
+    {
+      "market": "tarim_kredi",
+      "sube": "Istanbul Ümraniye Istiklal",
+      "urun": "Aybar Gezen Yumurta 10 Adet",
+      "fiyat": 99,
+      "birimFiyat": 9.9,
+      "birim": "Adet",
+      "indexTime": "12.12.2026 11:15",
+      "indirimli": ""
+    },
+    {
+      "market": "hakmar",
+      "sube": "Barış  Ataşehir",
+      "urun": "Kandırabirlik Yumurta Gezen Tavuk 53-62 Gr 15 Adet",
+      "fiyat": 155,
+      "birimFiyat": 10.333333,
+      "birim": "Adet",
+      "indexTime": "12.12.2026 11:15",
+      "indirimli": ""
+    }
+  ]
+}

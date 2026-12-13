@@ -1,0 +1,25 @@
+{
+  "merkez": {
+    "ad": "Ataşehir Mustafa Kemal Mahallesi 3007. Cadde",
+    "latitude": 41.003456838710555,
+    "longitude": 29.099491796893872,
+    "distanceKm": 10
+  },
+  "arama": {
+    "sayfaBoyu": 24,
+    "enFazlaSayfa": 2
+  },
+  "http": {
+    "istekAraligiMs": 1500,
+    "zamanAsimiMs": 12000,
+    "enFazlaDeneme": 3
+  },
+  "sehirler": [
+    {
+      "ad": "İstanbul",
+      "latitude": 41.003456838710555,
+      "longitude": 29.099491796893872,
+      "distanceKm": 10
+    }
+  ]
+}

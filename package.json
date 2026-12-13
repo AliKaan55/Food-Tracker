@@ -1,0 +1,14 @@
+{
+  "name": "menu-planlayici",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Haftalık menü planlayıcı ve market fiyatı çekici",
+  "type": "commonjs",
+  "scripts": {
+    "kesif": "node araclar/kesif.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

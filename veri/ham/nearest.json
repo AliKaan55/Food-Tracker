@@ -1,0 +1,716 @@
+{
+  "cekilmeZamani": "2026-12-13T02:13:38.386Z",
+  "merkez": {
+    "ad": "Ataşehir Mustafa Kemal Mahallesi 3007. Cadde",
+    "latitude": 41.003456838710555,
+    "longitude": 29.099491796893872,
+    "distanceKm": 10
+  },
+  "istek": {
+    "latitude": 41.003456838710555,
+    "longitude": 29.099491796893872,
+    "distance": 10
+  },
+  "subeler": [
+    {
+      "id": "bim-7276",
+      "sellerName": "Geçit  Ataşehir",
+      "location": {
+        "lon": 29.097198,
+        "lat": 41.006527
+      },
+      "marketName": "bim",
+      "distance": 391.71160119615905
+    },
+    {
+      "id": "sok-10120",
+      "sellerName": "Ataşehir Mustafa Kemal",
+      "location": {
+        "lon": 29.095499,
+        "lat": 41.005585
+      },
+      "marketName": "sok",
+      "distance": 409.9472952684204
+    },
+    {
+      "id": "sok-4159",
+      "sellerName": "Şok Minimetin",
+      "location": {
+        "lon": 29.095016,
+        "lat": 41.001022
+      },
+      "marketName": "sok",
+      "distance": 462.602346826354
+    },
+    {
+      "id": "a101-E966",
+      "sellerName": "Varyap Ataşehir Istanbul",
+      "location": {
+        "lon": 29.1014,
+        "lat": 40.998844
+      },
+      "marketName": "a101",
+      "distance": 536.9786099921503
+    },
+    {
+      "id": "a101-D640",
+      "sellerName": "Haldun Alagaş Ümraniye Istanbul",
+      "location": {
+        "lon": 29.099125,
+        "lat": 41.008324
+      },
+      "marketName": "a101",
+      "distance": 541.8211015208846
+    },
+    {
+      "id": "carrefour-2050",
+      "sellerName": "Istanbul Ataşehır Batı Ataşehı",
+      "location": {
+        "lon": 29.101425,
+        "lat": 40.9986
+      },
+      "marketName": "carrefour",
+      "distance": 563.5297124355
+    },
+    {
+      "id": "sok-13640",
+      "sellerName": "Ümraniye 3001cad",
+      "location": {
+        "lon": 29.0982,
+        "lat": 41.0087
+      },
+      "marketName": "sok",
+      "distance": 592.894226514624
+    },
+    {
+      "id": "bim-5796",
+      "sellerName": "Mustafa Kemal  Ataşehir",
+      "location": {
+        "lon": 29.092487,
+        "lat": 41.00231
+      },
+      "marketName": "bim",
+      "distance": 601.0188798120071
+    },
+    {
+      "id": "migros-9920",
+      "sellerName": "Finans Merkezi Istanbul Mm",
+      "location": {
+        "lon": 29.10692,
+        "lat": 41.00247
+      },
+      "marketName": "migros",
+      "distance": 632.6813188537824
+    },
+    {
+      "id": "sok-13547",
+      "sellerName": "Ataşehir Çeşmeci Sok",
+      "location": {
+        "lon": 29.0976,
+        "lat": 40.9978
+      },
+      "marketName": "sok",
+      "distance": 648.3861147676373
+    },
+    {
+      "id": "a101-I883",
+      "sellerName": "30 Ağustos Ümraniye Istanbul",
+      "location": {
+        "lon": 29.098993,
+        "lat": 41.00929
+      },
+      "marketName": "a101",
+      "distance": 649.5503743357682
+    },
+    {
+      "id": "hakmar-5413",
+      "sellerName": "Barış  Ataşehir",
+      "location": {
+        "lon": 29.092518,
+        "lat": 41.006744
+      },
+      "marketName": "hakmar",
+      "distance": 689.615674663265
+    },
+    {
+      "id": "bim-G406",
+      "sellerName": "Atakentümraniye",
+      "location": {
+        "lon": 29.102625,
+        "lat": 41.00923
+      },
+      "marketName": "bim",
+      "distance": 693.571432449585
+    },
+    {
+      "id": "a101-4151",
+      "sellerName": "Ferah Üsküdar Istanbul",
+      "location": {
+        "lon": 29.102121,
+        "lat": 41.00949
+      },
+      "marketName": "a101",
+      "distance": 706.0203240679668
+    },
+    {
+      "id": "migros-5136",
+      "sellerName": "Water Garden Avm Istanbul Mm",
+      "location": {
+        "lon": 29.098097,
+        "lat": 40.99717
+      },
+      "marketName": "migros",
+      "distance": 708.3757369979602
+    },
+    {
+      "id": "a101-4112",
+      "sellerName": "Aşık Veysel Ataşehir Istanbul",
+      "location": {
+        "lon": 29.091513,
+        "lat": 41.001186
+      },
+      "marketName": "a101",
+      "distance": 715.1227411036148
+    },
+    {
+      "id": "sok-11826",
+      "sellerName": "Ataşehir Ömer Halis",
+      "location": {
+        "lon": 29.091427,
+        "lat": 41.00078
+      },
+      "marketName": "sok",
+      "distance": 738.9395225686249
+    },
+    {
+      "id": "a101-5164",
+      "sellerName": "Japonevleri Ataşehir Istanbul",
+      "location": {
+        "lon": 29.092154,
+        "lat": 41.00754
+      },
+      "marketName": "a101",
+      "distance": 764.7512714966492
+    },
+    {
+      "id": "a101-D031",
+      "sellerName": "Kent Çarşı Ataşehir Istanbul",
+      "location": {
+        "lon": 29.104424,
+        "lat": 40.997303
+      },
+      "marketName": "a101",
+      "distance": 799.220063542888
+    },
+    {
+      "id": "sok-2331",
+      "sellerName": "Mustafa Paşa Esatpaşa",
+      "location": {
+        "lon": 29.090523,
+        "lat": 41.00631
+      },
+      "marketName": "sok",
+      "distance": 816.2679408634988
+    },
+    {
+      "id": "carrefour-2013",
+      "sellerName": "Istanbul Kentplus Gurme",
+      "location": {
+        "lon": 29.104172,
+        "lat": 40.996822
+      },
+      "marketName": "carrefour",
+      "distance": 835.2459664329886
+    },
+    {
+      "id": "a101-D051",
+      "sellerName": "Talimhane Üsküdar Istanbul",
+      "location": {
+        "lon": 29.099854,
+        "lat": 41.011074
+      },
+      "marketName": "a101",
+      "distance": 847.157429091823
+    },
+    {
+      "id": "bim-Y361",
+      "sellerName": "Gülbahçe ümraniye",
+      "location": {
+        "lon": 29.096369,
+        "lat": 41.01097
+      },
+      "marketName": "bim",
+      "distance": 875.2534582012909
+    },
+    {
+      "id": "bim-Y349",
+      "sellerName": "Çetinümraniye",
+      "location": {
+        "lon": 29.100277,
+        "lat": 41.01135
+      },
+      "marketName": "bim",
+      "distance": 879.6082054504607
+    },
+    {
+      "id": "sok-6917",
+      "sellerName": "Reşitpaşa Cadde Ümraniye",
+      "location": {
+        "lon": 29.101177,
+        "lat": 41.011417
+      },
+      "marketName": "sok",
+      "distance": 895.9951404415009
+    },
+    {
+      "id": "hakmar-5338",
+      "sellerName": "Esatpaşa  Ataşehir",
+      "location": {
+        "lon": 29.088673,
+        "lat": 41.00374
+      },
+      "marketName": "hakmar",
+      "distance": 907.8795260487001
+    },
+    {
+      "id": "bim-Y399",
+      "sellerName": "Efsane  Ataşehir",
+      "location": {
+        "lon": 29.088673,
+        "lat": 41.003754
+      },
+      "marketName": "bim",
+      "distance": 907.9395999118226
+    },
+    {
+      "id": "a101-4256",
+      "sellerName": "Yirmi Üç Nisan Ümraniye  Istanbul",
+      "location": {
+        "lon": 29.106974,
+        "lat": 41.00942
+      },
+      "marketName": "a101",
+      "distance": 912.609782583902
+    },
+    {
+      "id": "a101-9748",
+      "sellerName": "Yeni Atapol Ümraniye Istanbul",
+      "location": {
+        "lon": 29.107096,
+        "lat": 41.009377
+      },
+      "marketName": "a101",
+      "distance": 916.3252409259187
+    },
+    {
+      "id": "sok-8742",
+      "sellerName": "Ortanca Sk Armağanevler",
+      "location": {
+        "lon": 29.106918,
+        "lat": 41.009598
+      },
+      "marketName": "sok",
+      "distance": 924.0443113680562
+    },
+    {
+      "id": "bim-7416",
+      "sellerName": "Yeni Emlak  Ataşehir",
+      "location": {
+        "lon": 29.090559,
+        "lat": 40.998
+      },
+      "marketName": "bim",
+      "distance": 963.7254249396295
+    },
+    {
+      "id": "sok-10394",
+      "sellerName": "Ataşehir Hacı Bekir",
+      "location": {
+        "lon": 29.087389,
+        "lat": 41.00225
+      },
+      "marketName": "sok",
+      "distance": 1023.8096792065542
+    },
+    {
+      "id": "bim-Q051",
+      "sellerName": "Latife Hanım ataşehir",
+      "location": {
+        "lon": 29.088116,
+        "lat": 40.99976
+      },
+      "marketName": "bim",
+      "distance": 1038.7583240916854
+    },
+    {
+      "id": "bim-H694",
+      "sellerName": "Batı Ataşehir  Istanbul",
+      "location": {
+        "lon": 29.106663,
+        "lat": 40.995655
+      },
+      "marketName": "bim",
+      "distance": 1055.198157654073
+    },
+    {
+      "id": "bim-Y368",
+      "sellerName": "Nişancı  Ümraniye",
+      "location": {
+        "lon": 29.09322,
+        "lat": 41.011883
+      },
+      "marketName": "bim",
+      "distance": 1074.0688722077684
+    },
+    {
+      "id": "migros-2177",
+      "sellerName": "Uphill Mm Migros",
+      "location": {
+        "lon": 29.106924,
+        "lat": 40.99558
+      },
+      "marketName": "migros",
+      "distance": 1074.739157605933
+    },
+    {
+      "id": "hakmar-5435",
+      "sellerName": "Atakent  Ümraniye",
+      "location": {
+        "lon": 29.102165,
+        "lat": 41.01304
+      },
+      "marketName": "hakmar",
+      "distance": 1088.2986655727757
+    },
+    {
+      "id": "sok-6396",
+      "sellerName": "Ümraniye Cengiz Topel",
+      "location": {
+        "lon": 29.094349,
+        "lat": 41.012573
+      },
+      "marketName": "sok",
+      "distance": 1101.1761761793675
+    },
+    {
+      "id": "tarim_kredi-7076",
+      "sellerName": "Istanbul Ataşehir Ziyapaşa",
+      "location": {
+        "lon": 29.08664,
+        "lat": 40.998974
+      },
+      "marketName": "tarim_kredi",
+      "distance": 1187.437556579945
+    },
+    {
+      "id": "hakmar-5573",
+      "sellerName": "Evtaş  Ümraniye",
+      "location": {
+        "lon": 29.110184,
+        "lat": 41.0115
+      },
+      "marketName": "hakmar",
+      "distance": 1266.3024971230077
+    },
+    {
+      "id": "hakmar-5503",
+      "sellerName": "Cengiz Topel  Ümraniye",
+      "location": {
+        "lon": 29.095234,
+        "lat": 41.014442
+      },
+      "marketName": "hakmar",
+      "distance": 1272.0803727940538
+    },
+    {
+      "id": "migros-5996",
+      "sellerName": "Batı Ataşehir My World M",
+      "location": {
+        "lon": 29.106514,
+        "lat": 40.99179
+      },
+      "marketName": "migros",
+      "distance": 1423.9649325880757
+    },
+    {
+      "id": "hakmar-5166",
+      "sellerName": "Esenevler  Ümraniye",
+      "location": {
+        "lon": 29.09098,
+        "lat": 41.014908
+      },
+      "marketName": "hakmar",
+      "distance": 1459.1397265366597
+    },
+    {
+      "id": "hakmar-5651",
+      "sellerName": "Çiğdem  Ataşehir",
+      "location": {
+        "lon": 29.08332,
+        "lat": 40.99839
+      },
+      "marketName": "hakmar",
+      "distance": 1468.4719605126982
+    },
+    {
+      "id": "tarim_kredi-6998",
+      "sellerName": "Istanbul Ataşehir Yenisahra",
+      "location": {
+        "lon": 29.09086,
+        "lat": 40.99137
+      },
+      "marketName": "tarim_kredi",
+      "distance": 1525.7265741489975
+    },
+    {
+      "id": "hakmar-5305",
+      "sellerName": "Aydın Gümüş  Ataşehir",
+      "location": {
+        "lon": 29.080988,
+        "lat": 41.003292
+      },
+      "marketName": "hakmar",
+      "distance": 1551.9599117564517
+    },
+    {
+      "id": "carrefour-5135",
+      "sellerName": "Istanbul Soyak Yenışehır 2 Mın",
+      "location": {
+        "lon": 29.11836,
+        "lat": 41.005863
+      },
+      "marketName": "carrefour",
+      "distance": 1604.9859976967175
+    },
+    {
+      "id": "migros-5641",
+      "sellerName": "Batı Ataşehir Ist Mm Migros",
+      "location": {
+        "lon": 29.1053,
+        "lat": 40.9896
+      },
+      "marketName": "migros",
+      "distance": 1615.0316653783066
+    },
+    {
+      "id": "carrefour-2038",
+      "sellerName": "Istanbul Soyak Yenışehır Gurme",
+      "location": {
+        "lon": 29.117685,
+        "lat": 41.008373
+      },
+      "marketName": "carrefour",
+      "distance": 1620.779748057781
+    },
+    {
+      "id": "carrefour-3542",
+      "sellerName": "Istanbul Dumankaya Ikon Süper",
+      "location": {
+        "lon": 29.0853,
+        "lat": 40.9932
+      },
+      "marketName": "carrefour",
+      "distance": 1648.108774038941
+    },
+    {
+      "id": "carrefour-5159",
+      "sellerName": "Istanbul Üsküdar Esatpaşa Mını",
+      "location": {
+        "lon": 29.08293,
+        "lat": 41.01162
+      },
+      "marketName": "carrefour",
+      "distance": 1658.9659656993056
+    },
+    {
+      "id": "tarim_kredi-5358",
+      "sellerName": "Istanbul Ümraniye Esenevler",
+      "location": {
+        "lon": 29.08726,
+        "lat": 41.01524
+      },
+      "marketName": "tarim_kredi",
+      "distance": 1663.4817302708072
+    },
+    {
+      "id": "carrefour-5127",
+      "sellerName": "Istanbul Ataşehır Örnek Mah Mı",
+      "location": {
+        "lon": 29.080984,
+        "lat": 40.99794
+      },
+      "marketName": "carrefour",
+      "distance": 1668.900714838104
+    },
+    {
+      "id": "hakmar-5115",
+      "sellerName": "Marmara  Ümraniye",
+      "location": {
+        "lon": 29.097015,
+        "lat": 41.01862
+      },
+      "marketName": "hakmar",
+      "distance": 1697.9102955918306
+    },
+    {
+      "id": "hakmar-5071",
+      "sellerName": "Çakmak  Ümraniye",
+      "location": {
+        "lon": 29.113316,
+        "lat": 41.014988
+      },
+      "marketName": "hakmar",
+      "distance": 1728.1566213287908
+    },
+    {
+      "id": "carrefour-2011",
+      "sellerName": "Istanbul Palladıum Gurme",
+      "location": {
+        "lon": 29.100344,
+        "lat": 40.986736
+      },
+      "marketName": "carrefour",
+      "distance": 1859.513292776477
+    },
+    {
+      "id": "migros-8500",
+      "sellerName": "Reşit Paşa Cd Ümraniye Ist Mm",
+      "location": {
+        "lon": 29.106483,
+        "lat": 41.01966
+      },
+      "marketName": "migros",
+      "distance": 1893.9618303596205
+    },
+    {
+      "id": "tarim_kredi-7498",
+      "sellerName": "Istanbul Ataşehir Bağımsızlık",
+      "location": {
+        "lon": 29.076496,
+        "lat": 41.003746
+      },
+      "marketName": "tarim_kredi",
+      "distance": 1928.8407552806104
+    },
+    {
+      "id": "migros-2189",
+      "sellerName": "Optimum Mmm Migros",
+      "location": {
+        "lon": 29.085724,
+        "lat": 40.988865
+      },
+      "marketName": "migros",
+      "distance": 1990.7352874407745
+    },
+    {
+      "id": "migros-5985",
+      "sellerName": "Ataşehir Andromeda Gold Mm",
+      "location": {
+        "lon": 29.117516,
+        "lat": 40.99154
+      },
+      "marketName": "migros",
+      "distance": 2009.892544816812
+    },
+    {
+      "id": "carrefour-1057",
+      "sellerName": "Istanbul Ataşehır Metropol Hıp",
+      "location": {
+        "lon": 29.12082,
+        "lat": 40.994923
+      },
+      "marketName": "carrefour",
+      "distance": 2024.715571593414
+    },
+    {
+      "id": "tarim_kredi-5057",
+      "sellerName": "Istanbul Libadiye Market",
+      "location": {
+        "lon": 29.073286,
+        "lat": 41.00711
+      },
+      "marketName": "tarim_kredi",
+      "distance": 2234.9527195072333
+    },
+    {
+      "id": "migros-3939",
+      "sellerName": "Mjet Sahrayıcedit Istanbul",
+      "location": {
+        "lon": 29.088455,
+        "lat": 40.984875
+      },
+      "marketName": "migros",
+      "distance": 2263.016711654775
+    },
+    {
+      "id": "migros-318",
+      "sellerName": "Soyak Mmm Migros",
+      "location": {
+        "lon": 29.07287,
+        "lat": 40.99993
+      },
+      "marketName": "migros",
+      "distance": 2266.837454924889
+    },
+    {
+      "id": "tarim_kredi-5825",
+      "sellerName": "Istanbul Ümraniye Istiklal",
+      "location": {
+        "lon": 29.10738,
+        "lat": 41.02301
+      },
+      "marketName": "tarim_kredi",
+      "distance": 2271.5854909563373
+    },
+    {
+      "id": "carrefour-5225",
+      "sellerName": "Istanbul Şerıfalı Burak Kurtul",
+      "location": {
+        "lon": 29.126663,
+        "lat": 41.000008
+      },
+      "marketName": "carrefour",
+      "distance": 2310.965244017465
+    },
+    {
+      "id": "tarim_kredi-5035",
+      "sellerName": "Istanbul Ümraniye Market",
+      "location": {
+        "lon": 29.09958,
+        "lat": 41.02452
+      },
+      "marketName": "tarim_kredi",
+      "distance": 2341.019550699069
+    },
+    {
+      "id": "tarim_kredi-5693",
+      "sellerName": "Istanbul Ümraniye Elalmış Aşağı",
+      "location": {
+        "lon": 29.12994,
+        "lat": 41.00294
+      },
+      "marketName": "tarim_kredi",
+      "distance": 2554.3825737657385
+    },
+    {
+      "id": "tarim_kredi-6002",
+      "sellerName": "Istanbul Üsküdar Ayazma",
+      "location": {
+        "lon": 29.06749,
+        "lat": 41.00066
+      },
+      "marketName": "tarim_kredi",
+      "distance": 2701.9315091153376
+    },
+    {
+      "id": "tarim_kredi-7608",
+      "sellerName": "Istanbul Kadıköy Imam Ramiz",
+      "location": {
+        "lon": 29.076038,
+        "lat": 40.98611
+      },
+      "marketName": "tarim_kredi",
+      "distance": 2754.2459915823506
+    }
+  ]
+}

@@ -1,0 +1,1490 @@
+{
+  "cekilmeZamani": "2026-12-13T02:13:38.982Z",
+  "istek": {
+    "keywords": "Yumurta",
+    "pages": 0,
+    "size": 24,
+    "latitude": 41.003456838710555,
+    "longitude": 29.099491796893872,
+    "distance": 10,
+    "depots": [
+      "bim-7276",
+      "sok-10120",
+      "sok-4159",
+      "a101-E966",
+      "a101-D640",
+      "carrefour-2050",
+      "sok-13640",
+      "bim-5796",
+      "migros-9920",
+      "sok-13547",
+      "a101-I883",
+      "hakmar-5413",
+      "bim-G406",
+      "a101-4151",
+      "migros-5136",
+      "a101-4112",
+      "sok-11826",
+      "a101-5164",
+      "a101-D031",
+      "sok-2331",
+      "carrefour-2013",
+      "a101-D051",
+      "bim-Y361",
+      "bim-Y349",
+      "sok-6917",
+      "hakmar-5338",
+      "bim-Y399",
+      "a101-4256",
+      "a101-9748",
+      "sok-8742",
+      "bim-7416",
+      "sok-10394",
+      "bim-Q051",
+      "bim-H694",
+      "bim-Y368",
+      "migros-2177",
+      "hakmar-5435",
+      "sok-6396",
+      "tarim_kredi-7076",
+      "hakmar-5573",
+      "hakmar-5503",
+      "migros-5996",
+      "hakmar-5166",
+      "hakmar-5651",
+      "tarim_kredi-6998",
+      "hakmar-5305",
+      "carrefour-5135",
+      "migros-5641",
+      "carrefour-2038",
+      "carrefour-3542",
+      "carrefour-5159",
+      "tarim_kredi-5358",
+      "carrefour-5127",
+      "hakmar-5115",
+      "hakmar-5071",
+      "carrefour-2011",
+      "migros-8500",
+      "tarim_kredi-7498",
+      "migros-2189",
+      "migros-5985",
+      "carrefour-1057",
+      "tarim_kredi-5057",
+      "migros-3939",
+      "migros-318",
+      "tarim_kredi-5825",
+      "carrefour-5225",
+      "tarim_kredi-5035",
+      "tarim_kredi-5693",
+      "tarim_kredi-6002",
+      "tarim_kredi-7608"
+    ]
+  },
+  "cevap": {
+    "numberOfFound": 115,
+    "searchResultType": 1,
+    "content": [
+      {
+        "id": "0UXZ",
+        "title": "Orvital Organik Yumurta 10 Adet",
+        "brand": "Orvital",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/20001940.png",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Organi̇k Yumurta No 0",
+          "Yumurta",
+          "Organik Yumurta No 0"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "migros-5136",
+            "depotName": "Water Garden Avm Istanbul Mm",
+            "price": 169.95,
+            "unitPrice": "16,99 ₺/Adet",
+            "unitPriceValue": 16.994999,
+            "marketAdi": "migros",
+            "percentage": 0,
+            "longitude": 29.098097,
+            "latitude": 40.99717,
+            "indexTime": "12.12.2026 11:10",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0TJ5",
+        "title": "Kor Organik Yumurta 53-62 Gr 10 Adet",
+        "brand": "Kor",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/20001924.png",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Organi̇k Yumurta No 0",
+          "Yumurta",
+          "Organik Yumurta No 0"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "migros-2177",
+            "depotName": "Uphill Mm Migros",
+            "price": 159.95,
+            "unitPrice": "15,99 ₺/Adet",
+            "unitPriceValue": 15.995,
+            "marketAdi": "migros",
+            "percentage": 0,
+            "longitude": 29.106924,
+            "latitude": 40.99558,
+            "indexTime": "12.12.2026 11:11",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0627",
+        "title": "Artorganik Yumurta 15 Adet",
+        "brand": "Artorganik",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/107268.jpg",
+        "refinedQuantityUnit": "15 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Organik Yumurta",
+          "Şarküteri - Kahvaltılık"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "tarim_kredi-7076",
+            "depotName": "Istanbul Ataşehir Ziyapaşa",
+            "price": 179,
+            "unitPrice": "11,93 ₺/Adet",
+            "unitPriceValue": 11.933333,
+            "marketAdi": "tarim_kredi",
+            "percentage": 0,
+            "longitude": 29.08664,
+            "latitude": 40.998974,
+            "indexTime": "12.12.2026 11:15",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "1YPS",
+        "title": "Akyaka Gezen Yumurta M Boy 15 Adet",
+        "brand": "Akyaka",
+        "refinedQuantityUnit": "15 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Gezen Tavuk Yumurtası",
+          "Şarküteri - Kahvaltılık"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "tarim_kredi-5825",
+            "depotName": "Istanbul Ümraniye Istiklal",
+            "price": 165,
+            "unitPrice": "11,00 ₺/Adet",
+            "unitPriceValue": 11,
+            "marketAdi": "tarim_kredi",
+            "percentage": 0,
+            "longitude": 29.10738,
+            "latitude": 41.02301,
+            "indexTime": "12.12.2026 11:15",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0GZ3",
+        "title": "Carrefour Yumurta 30 Adet",
+        "brand": "Carrefour",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30239970.png",
+        "refinedQuantityUnit": "30 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Self Servıs",
+          "Günlük"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "carrefour-5135",
+            "depotName": "Istanbul Soyak Yenışehır 2 Mın",
+            "price": 179.5,
+            "unitPrice": "5,98 ₺/Adet",
+            "unitPriceValue": 5.983333,
+            "marketAdi": "carrefour",
+            "percentage": 0,
+            "longitude": 29.11836,
+            "latitude": 41.005863,
+            "indexTime": "12.12.2026 11:18",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0QE9",
+        "title": "Organik Yumurta 6 Adet",
+        "brand": "Markasız",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/101741.png",
+        "refinedQuantityUnit": "6 Adet",
+        "categories": [
+          "01-etli Mamuller",
+          "011102-özel Yumurtalar",
+          "0111-yumurta"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "bim-7276",
+            "depotName": "Geçit  Ataşehir",
+            "price": 64,
+            "discountlessPrice": 75,
+            "unitPrice": "10,67 ₺/Adet",
+            "unitPriceValue": 10.666667,
+            "marketAdi": "bim",
+            "percentage": 0,
+            "longitude": 29.097198,
+            "latitude": 41.006527,
+            "indexTime": "12.12.2026 11:13",
+            "discount": true,
+            "discountRatio": 0.14666666,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0IPM",
+        "title": "Carrefour Bio Organik Yumurta 10 Adet",
+        "brand": "Carrefour",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30259863.png",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Self Servıs",
+          "Günlük"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "carrefour-5135",
+            "depotName": "Istanbul Soyak Yenışehır 2 Mın",
+            "price": 159.95,
+            "unitPrice": "15,99 ₺/Adet",
+            "unitPriceValue": 15.995,
+            "marketAdi": "carrefour",
+            "percentage": 0,
+            "longitude": 29.11836,
+            "latitude": 41.005863,
+            "indexTime": "12.12.2026 11:16",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0GWI",
+        "title": "Carrefour Bio Organik Yumurta 6 Adet",
+        "brand": "Carrefour",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30259864.png",
+        "refinedQuantityUnit": "6 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Self Servıs",
+          "Günlük"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "carrefour-3542",
+            "depotName": "Istanbul Dumankaya Ikon Süper",
+            "price": 97.95,
+            "unitPrice": "16,32 ₺/Adet",
+            "unitPriceValue": 16.324999,
+            "marketAdi": "carrefour",
+            "percentage": 0,
+            "longitude": 29.0853,
+            "latitude": 40.9932,
+            "indexTime": "12.12.2026 11:16",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "1OLM",
+        "title": "Güres Bıldırcın Yumurta 12 Adet",
+        "brand": "Güres",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/20000308.png",
+        "refinedQuantityUnit": "12 Adet",
+        "categories": [
+          "Diğer Yumurta",
+          "Özel Yumurta",
+          "Yumurta",
+          "Yumurta Bıldırcın",
+          "Di̇ğer Yumurta",
+          "Et Ve Etli̇ Mamüller"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "a101-E966",
+            "depotName": "Varyap Ataşehir Istanbul",
+            "price": 55,
+            "unitPrice": "4,58 ₺/Adet",
+            "unitPriceValue": 4.5833335,
+            "marketAdi": "a101",
+            "percentage": 0,
+            "longitude": 29.1014,
+            "latitude": 40.998844,
+            "indexTime": "12.12.2026 11:18",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          },
+          {
+            "depotId": "sok-13640",
+            "depotName": "Ümraniye 3001cad",
+            "price": 61.9,
+            "unitPrice": "5,16 ₺/Adet",
+            "unitPriceValue": 5.1583333,
+            "marketAdi": "sok",
+            "percentage": 12.545458,
+            "longitude": 29.0982,
+            "latitude": 41.0087,
+            "indexTime": "12.12.2026 11:18",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          },
+          {
+            "depotId": "migros-9920",
+            "depotName": "Finans Merkezi Istanbul Mm",
+            "price": 81.95,
+            "unitPrice": "6,83 ₺/Adet",
+            "unitPriceValue": 6.8291664,
+            "marketAdi": "migros",
+            "percentage": 48.999996,
+            "longitude": 29.10692,
+            "latitude": 41.00247,
+            "indexTime": "12.12.2026 11:18",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "3W82",
+        "title": "Yumurta M Boy 53-62 Gr 30 Adet",
+        "brand": "Markasız",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/11002432.png",
+        "refinedQuantityUnit": "30 Adet",
+        "categories": [
+          "Yumurta 30'lu",
+          "Yumurta",
+          "Et Ve Etli̇ Mamüller"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "a101-D640",
+            "depotName": "Haldun Alagaş Ümraniye Istanbul",
+            "price": 149,
+            "unitPrice": "4,97 ₺/Adet",
+            "unitPriceValue": 4.9666667,
+            "marketAdi": "a101",
+            "percentage": 0,
+            "longitude": 29.099125,
+            "latitude": 41.008324,
+            "indexTime": "12.12.2026 11:13",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0BV2",
+        "title": "Sade Organik Yumurta 10 Adet",
+        "brand": "Sade Organik",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30007323.png",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Self Servıs",
+          "Günlük"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "carrefour-1057",
+            "depotName": "Istanbul Ataşehır Metropol Hıp",
+            "price": 156.5,
+            "unitPrice": "15,65 ₺/Adet",
+            "unitPriceValue": 15.65,
+            "marketAdi": "carrefour",
+            "percentage": 0,
+            "longitude": 29.12082,
+            "latitude": 40.994923,
+            "indexTime": "12.12.2026 11:16",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "1PRW",
+        "title": "Doğalım Yumurta 6 Adet",
+        "brand": "Doğalım",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30077892.png",
+        "refinedQuantityUnit": "6 Adet",
+        "categories": [
+          "Yumurta",
+          "Gıda",
+          "Ni̇teli̇kli̇ Normal Yumurta No 3",
+          "Nitelikli Normal Yumurta No 3",
+          "Self Servıs",
+          "Günlük",
+          "Normal Yumurta No 3"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "migros-5136",
+            "depotName": "Water Garden Avm Istanbul Mm",
+            "price": 59.95,
+            "unitPrice": "9,99 ₺/Adet",
+            "unitPriceValue": 9.991667,
+            "marketAdi": "migros",
+            "percentage": 0,
+            "longitude": 29.098097,
+            "latitude": 40.99717,
+            "indexTime": "12.12.2026 11:16",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          },
+          {
+            "depotId": "carrefour-1057",
+            "depotName": "Istanbul Ataşehır Metropol Hıp",
+            "price": 63.45,
+            "unitPrice": "10,57 ₺/Adet",
+            "unitPriceValue": 10.575,
+            "marketAdi": "carrefour",
+            "percentage": 5.8381987,
+            "longitude": 29.12082,
+            "latitude": 40.994923,
+            "indexTime": "12.12.2026 11:16",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "182O",
+        "title": "Kahverengi Yumurta 10 Adet",
+        "brand": "Markasız",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "01-etli Mamuller",
+          "011102-özel Yumurtalar",
+          "0111-yumurta"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "bim-7276",
+            "depotName": "Geçit  Ataşehir",
+            "price": 95,
+            "unitPrice": "9,50 ₺/Adet",
+            "unitPriceValue": 9.5,
+            "marketAdi": "bim",
+            "percentage": 0,
+            "longitude": 29.097198,
+            "latitude": 41.006527,
+            "indexTime": "12.12.2026 11:13",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0AY5",
+        "title": "Carrefour Kafessiz Yumurta 20 Adet",
+        "brand": "Carrefour",
+        "refinedQuantityUnit": "20 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Self Servıs",
+          "Günlük"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "carrefour-5135",
+            "depotName": "Istanbul Soyak Yenışehır 2 Mın",
+            "price": 189.95,
+            "unitPrice": "9,50 ₺/Adet",
+            "unitPriceValue": 9.497499,
+            "marketAdi": "carrefour",
+            "percentage": 0,
+            "longitude": 29.11836,
+            "latitude": 41.005863,
+            "indexTime": "12.12.2026 11:16",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "01PV",
+        "title": "Bili Bili Yumurta 15 Adet",
+        "brand": "Bili Bili",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/101381.png",
+        "refinedQuantityUnit": "15 Adet",
+        "categories": [
+          "011101-normal Yumurtalar",
+          "01-etli Mamuller",
+          "0111-yumurta"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "bim-7276",
+            "depotName": "Geçit  Ataşehir",
+            "price": 105,
+            "unitPrice": "7,00 ₺/Adet",
+            "unitPriceValue": 7,
+            "marketAdi": "bim",
+            "percentage": 0,
+            "longitude": 29.097198,
+            "latitude": 41.006527,
+            "indexTime": "12.12.2026 11:17",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "3X19",
+        "title": "Mutlu Organik Yumurta M Boy 10 Adet",
+        "brand": "Mutlu",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Organik Yumurta",
+          "Şarküteri - Kahvaltılık"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "tarim_kredi-7076",
+            "depotName": "Istanbul Ataşehir Ziyapaşa",
+            "price": 119,
+            "unitPrice": "11,90 ₺/Adet",
+            "unitPriceValue": 11.9,
+            "marketAdi": "tarim_kredi",
+            "percentage": 0,
+            "longitude": 29.08664,
+            "latitude": 40.998974,
+            "indexTime": "12.12.2026 11:15",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0K3T",
+        "title": "Tarım Kredi Organik Yumurta 10 Adet",
+        "brand": "Tarım Kredi",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/112001.png",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Organik Yumurta",
+          "Şarküteri - Kahvaltılık"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "tarim_kredi-7076",
+            "depotName": "Istanbul Ataşehir Ziyapaşa",
+            "price": 125,
+            "unitPrice": "12,50 ₺/Adet",
+            "unitPriceValue": 12.5,
+            "marketAdi": "tarim_kredi",
+            "percentage": 0,
+            "longitude": 29.08664,
+            "latitude": 40.998974,
+            "indexTime": "12.12.2026 11:15",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "09XA",
+        "title": "Kandırabirlik Yumurta Gezen Tavuk 53-62 Gr 15 Adet",
+        "brand": "Kandırabirlik",
+        "refinedQuantityUnit": "15 Adet",
+        "categories": [
+          "Tavuk Yum",
+          "Tavuk Yumurtası",
+          "Spot Ürünler"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "hakmar-5413",
+            "depotName": "Barış  Ataşehir",
+            "price": 155,
+            "unitPrice": "10,33 ₺/Adet",
+            "unitPriceValue": 10.333333,
+            "marketAdi": "hakmar",
+            "percentage": 0,
+            "longitude": 29.092518,
+            "latitude": 41.006744,
+            "indexTime": "12.12.2026 11:15",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "09HV",
+        "title": "Gordo Organik Small Yumurta 30 Adet",
+        "brand": "Gordo",
+        "refinedQuantityUnit": "30 Adet",
+        "categories": [
+          "01-etli Mamuller",
+          "011102-özel Yumurtalar",
+          "0111-yumurta"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "bim-7276",
+            "depotName": "Geçit  Ataşehir",
+            "price": 185,
+            "unitPrice": "6,17 ₺/Adet",
+            "unitPriceValue": 6.1666665,
+            "marketAdi": "bim",
+            "percentage": 0,
+            "longitude": 29.097198,
+            "latitude": 41.006527,
+            "indexTime": "12.12.2026 11:13",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0SJS",
+        "title": "Güzide Hanım Organik Yumurta 6 Adet",
+        "brand": "Güzide Hanım",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/76146.png",
+        "refinedQuantityUnit": "6 Adet",
+        "categories": [
+          "Özel Yumurta",
+          "Yumurta"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "sok-10120",
+            "depotName": "Ataşehir Mustafa Kemal",
+            "price": 65,
+            "unitPrice": "10,83 ₺/Adet",
+            "unitPriceValue": 10.833333,
+            "marketAdi": "sok",
+            "percentage": 0,
+            "longitude": 29.095499,
+            "latitude": 41.005585,
+            "indexTime": "12.12.2026 11:08",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0JRD",
+        "title": "Aybar Gezen Yumurta 10 Adet",
+        "brand": "Aybar",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/121948.jpg",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Gezen Tavuk Yumurtası",
+          "Şarküteri - Kahvaltılık"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "tarim_kredi-5825",
+            "depotName": "Istanbul Ümraniye Istiklal",
+            "price": 99,
+            "unitPrice": "9,90 ₺/Adet",
+            "unitPriceValue": 9.9,
+            "marketAdi": "tarim_kredi",
+            "percentage": 0,
+            "longitude": 29.10738,
+            "latitude": 41.02301,
+            "indexTime": "12.12.2026 11:15",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "00ND",
+        "title": "Anaben Kahverengi M Boy Yumurta 53-62 Gr 10 Adet",
+        "brand": "Anaben",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Yumurta",
+          "Normal Yumurta"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "sok-10120",
+            "depotName": "Ataşehir Mustafa Kemal",
+            "price": 95,
+            "unitPrice": "9,50 ₺/Adet",
+            "unitPriceValue": 9.5,
+            "marketAdi": "sok",
+            "percentage": 0,
+            "longitude": 29.095499,
+            "latitude": 41.005585,
+            "indexTime": "12.12.2026 11:08",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "0CI6",
+        "title": "Carrefour Yumurta L Boy 15 Adet",
+        "brand": "Carrefour",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30239968.png",
+        "refinedQuantityUnit": "15 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Self Servıs",
+          "Günlük"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "carrefour-5135",
+            "depotName": "Istanbul Soyak Yenışehır 2 Mın",
+            "price": 105,
+            "unitPrice": "7,00 ₺/Adet",
+            "unitPriceValue": 7,
+            "marketAdi": "carrefour",
+            "percentage": 0,
+            "longitude": 29.11836,
+            "latitude": 41.005863,
+            "indexTime": "12.12.2026 11:17",
+            "discount": false,
+            "discountRatio": null,
+            "promotionText": null
+          }
+        ]
+      },
+      {
+        "id": "02J6",
+        "title": "Carrefour Gezen Tavuk Yumurta 10 Adet",
+        "brand": "Carrefour",
+        "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30248468.png",
+        "refinedQuantityUnit": "10 Adet",
+        "categories": [
+          "Gıda",
+          "Yumurta",
+          "Self Servıs",
+          "Günlük"
+        ],
+        "main_category": "Yumurta",
+        "menu_category": "Süt Ürünleri ve Kahvaltılık",
+        "productDepotInfoList": [
+          {
+            "depotId": "carrefour-2050",
+            "depotName": "Istanbul Ataşehır Batı Ataşehı",
+            "price": 104.95,
+            "discountlessPrice": 122.95,
+            "unitPrice": "10,49 ₺/Adet",
+            "unitPriceValue": 10.495,
+            "marketAdi": "carrefour",
+            "percentage": 0,
+            "longitude": 29.101425,
+            "latitude": 40.9986,
+            "indexTime": "12.12.2026 11:16",
+            "discount": true,
+            "discountRatio": 0.14640097,
+            "promotionText": null
+          }
+        ]
+      }
+    ],
+    "facetMap": {
+      "offer_market": [
+        {
+          "name": "migros",
+          "count": 40
+        },
+        {
+          "name": "carrefour",
+          "count": 24
+        },
+        {
+          "name": "a101",
+          "count": 23
+        },
+        {
+          "name": "tarim_kredi",
+          "count": 12
+        },
+        {
+          "name": "sok",
+          "count": 12
+        },
+        {
+          "name": "bim",
+          "count": 11
+        },
+        {
+          "name": "hakmar",
+          "count": 5
+        }
+      ],
+      "sub_category": [
+        {
+          "name": "Organik Yumurta",
+          "count": 30
+        },
+        {
+          "name": "Gezen Tavuk Yumurtası",
+          "count": 19
+        },
+        {
+          "name": "M Boy Yumurta",
+          "count": 17
+        },
+        {
+          "name": "L Boy Yumurta",
+          "count": 11
+        },
+        {
+          "name": "Bıldırcın Yumurtası",
+          "count": 3
+        },
+        {
+          "name": "XL Boy Yumurta",
+          "count": 1
+        },
+        {
+          "name": "Çocuk Çikolataları ve Sürpriz Ürünler",
+          "count": 29
+        },
+        {
+          "name": "İkramlık Çikolata",
+          "count": 1
+        },
+        {
+          "name": "Protein Tozları",
+          "count": 1
+        },
+        {
+          "name": "Diğer Makarna",
+          "count": 1
+        },
+        {
+          "name": "Saklama Kapları",
+          "count": 1
+        },
+        {
+          "name": "Yumuşak Şekerler",
+          "count": 1
+        }
+      ],
+      "refined_quantity_unit": [
+        {
+          "name": "10 Adet",
+          "count": 33
+        },
+        {
+          "name": "15 Adet",
+          "count": 21
+        },
+        {
+          "name": "6 Adet",
+          "count": 9
+        },
+        {
+          "name": "30 Adet",
+          "count": 8
+        },
+        {
+          "name": "20 Adet",
+          "count": 5
+        },
+        {
+          "name": "12 Adet",
+          "count": 3
+        },
+        {
+          "name": "1 Adet",
+          "count": 1
+        },
+        {
+          "name": "8 Adet",
+          "count": 1
+        }
+      ],
+      "offer_discount": [
+        {
+          "name": "false",
+          "count": 107
+        },
+        {
+          "name": "true",
+          "count": 9
+        }
+      ],
+      "main_category": [
+        {
+          "name": "Yumurta",
+          "count": 81,
+          "children": [
+            {
+              "name": "Organik Yumurta",
+              "count": 30
+            },
+            {
+              "name": "Gezen Tavuk Yumurtası",
+              "count": 19
+            },
+            {
+              "name": "M Boy Yumurta",
+              "count": 17
+            },
+            {
+              "name": "L Boy Yumurta",
+              "count": 11
+            },
+            {
+              "name": "Bıldırcın Yumurtası",
+              "count": 3
+            },
+            {
+              "name": "XL Boy Yumurta",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Çikolata",
+          "count": 30,
+          "children": [
+            {
+              "name": "Çocuk Çikolataları ve Sürpriz Ürünler",
+              "count": 29
+            },
+            {
+              "name": "İkramlık Çikolata",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Gıda Takviyeleri",
+          "count": 1,
+          "children": [
+            {
+              "name": "Protein Tozları",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Mantı Makarna ve Erişte",
+          "count": 1,
+          "children": [
+            {
+              "name": "Diğer Makarna",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Mutfak Sarf Malzemeleri",
+          "count": 1,
+          "children": [
+            {
+              "name": "Saklama Kapları",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Sakız ve Şekerleme",
+          "count": 1,
+          "children": [
+            {
+              "name": "Yumuşak Şekerler",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "refined_volume_weight": [
+        {
+          "name": "20 GR",
+          "count": 13
+        },
+        {
+          "name": "25 GR",
+          "count": 3
+        },
+        {
+          "name": "10 GR",
+          "count": 2
+        },
+        {
+          "name": "17.5 GR",
+          "count": 2
+        },
+        {
+          "name": "200 GR",
+          "count": 2
+        },
+        {
+          "name": "40 GR",
+          "count": 2
+        },
+        {
+          "name": "60 GR",
+          "count": 2
+        },
+        {
+          "name": "8 GR",
+          "count": 2
+        },
+        {
+          "name": "112 GR",
+          "count": 1
+        },
+        {
+          "name": "30 GR",
+          "count": 1
+        },
+        {
+          "name": "46 GR",
+          "count": 1
+        },
+        {
+          "name": "5 GR",
+          "count": 1
+        },
+        {
+          "name": "62 GR",
+          "count": 1
+        },
+        {
+          "name": "70 GR",
+          "count": 1
+        }
+      ],
+      "brand": [
+        {
+          "name": "Markasız",
+          "count": 10
+        },
+        {
+          "name": "Keskinoğlu",
+          "count": 9
+        },
+        {
+          "name": "Carrefour",
+          "count": 7
+        },
+        {
+          "name": "Kinder",
+          "count": 6
+        },
+        {
+          "name": "Anadolu Çiftliği",
+          "count": 4
+        },
+        {
+          "name": "Coşkun",
+          "count": 3
+        },
+        {
+          "name": "Doğalım",
+          "count": 3
+        },
+        {
+          "name": "Bili Bili",
+          "count": 2
+        },
+        {
+          "name": "Bonart",
+          "count": 2
+        },
+        {
+          "name": "Bonvio",
+          "count": 2
+        },
+        {
+          "name": "Dr. Antique",
+          "count": 2
+        },
+        {
+          "name": "Farmbella",
+          "count": 2
+        },
+        {
+          "name": "Hello Kitty",
+          "count": 2
+        },
+        {
+          "name": "Jimmy Toys",
+          "count": 2
+        },
+        {
+          "name": "Kumbasar",
+          "count": 2
+        },
+        {
+          "name": "Mlife",
+          "count": 2
+        },
+        {
+          "name": "Naturaköy",
+          "count": 2
+        },
+        {
+          "name": "Raya",
+          "count": 2
+        },
+        {
+          "name": "Tarım Kredi",
+          "count": 2
+        },
+        {
+          "name": "Toybox",
+          "count": 2
+        },
+        {
+          "name": "Toynero",
+          "count": 2
+        },
+        {
+          "name": "Yumtat",
+          "count": 2
+        },
+        {
+          "name": "Zaini",
+          "count": 2
+        },
+        {
+          "name": "Akyaka",
+          "count": 1
+        },
+        {
+          "name": "Ali Babanın Bahçesi",
+          "count": 1
+        },
+        {
+          "name": "Ali Babanın Bahçesinden",
+          "count": 1
+        },
+        {
+          "name": "Anaben",
+          "count": 1
+        },
+        {
+          "name": "Artorganik",
+          "count": 1
+        },
+        {
+          "name": "Atatürk Orman Çiftliği",
+          "count": 1
+        },
+        {
+          "name": "Aybar",
+          "count": 1
+        },
+        {
+          "name": "Bahçeci",
+          "count": 1
+        },
+        {
+          "name": "Bio Protein",
+          "count": 1
+        },
+        {
+          "name": "BoniBox",
+          "count": 1
+        },
+        {
+          "name": "Bıldıryum",
+          "count": 1
+        },
+        {
+          "name": "CP",
+          "count": 1
+        },
+        {
+          "name": "Flotty",
+          "count": 1
+        },
+        {
+          "name": "Flotty Herbs",
+          "count": 1
+        },
+        {
+          "name": "Flotty Sports",
+          "count": 1
+        },
+        {
+          "name": "Gordo",
+          "count": 1
+        },
+        {
+          "name": "Green Ranch",
+          "count": 1
+        },
+        {
+          "name": "Güres",
+          "count": 1
+        },
+        {
+          "name": "Güzide Hanım",
+          "count": 1
+        },
+        {
+          "name": "Happy Roots",
+          "count": 1
+        },
+        {
+          "name": "Haribo",
+          "count": 1
+        },
+        {
+          "name": "Kandırabirlik",
+          "count": 1
+        },
+        {
+          "name": "Kiddy",
+          "count": 1
+        },
+        {
+          "name": "Kor",
+          "count": 1
+        },
+        {
+          "name": "Kumartaşlı",
+          "count": 1
+        },
+        {
+          "name": "Kuromi",
+          "count": 1
+        },
+        {
+          "name": "Lol",
+          "count": 1
+        },
+        {
+          "name": "Milka",
+          "count": 1
+        },
+        {
+          "name": "Mutlu",
+          "count": 1
+        },
+        {
+          "name": "Nascita",
+          "count": 1
+        },
+        {
+          "name": "Nimet Hanım",
+          "count": 1
+        },
+        {
+          "name": "Orvital",
+          "count": 1
+        },
+        {
+          "name": "PJ Masks",
+          "count": 1
+        },
+        {
+          "name": "S.S. Organik Gıda",
+          "count": 1
+        },
+        {
+          "name": "Sade Gurme",
+          "count": 1
+        },
+        {
+          "name": "Sade Organik",
+          "count": 1
+        },
+        {
+          "name": "Topi",
+          "count": 1
+        },
+        {
+          "name": "Toy Toy",
+          "count": 1
+        },
+        {
+          "name": "Tümkop",
+          "count": 1
+        },
+        {
+          "name": "Yupaç",
+          "count": 1
+        },
+        {
+          "name": "Ülker",
+          "count": 1
+        }
+      ],
+      "market_names": [
+        {
+          "name": "migros",
+          "count": 40
+        },
+        {
+          "name": "carrefour",
+          "count": 24
+        },
+        {
+          "name": "a101",
+          "count": 23
+        },
+        {
+          "name": "tarim_kredi",
+          "count": 12
+        },
+        {
+          "name": "sok",
+          "count": 12
+        },
+        {
+          "name": "bim",
+          "count": 11
+        },
+        {
+          "name": "hakmar",
+          "count": 5
+        }
+      ],
+      "offer_price": [
+        {
+          "name": "0-20",
+          "count": 3
+        },
+        {
+          "name": "20-40",
+          "count": 12
+        },
+        {
+          "name": "40-60",
+          "count": 14
+        },
+        {
+          "name": "60-80",
+          "count": 12
+        },
+        {
+          "name": "80-100",
+          "count": 16
+        },
+        {
+          "name": "100-125",
+          "count": 13
+        },
+        {
+          "name": "125-150",
+          "count": 12
+        },
+        {
+          "name": "150-200",
+          "count": 35
+        },
+        {
+          "name": "200-250",
+          "count": 3
+        },
+        {
+          "name": "250-300",
+          "count": 3
+        }
+      ]
+    }
+  }
+}
